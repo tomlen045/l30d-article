@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>last30days</title>
+</head>
+<body>
+<!-- ===== 头图深色卡 ===== -->
+<section style="width:87%;margin-left:auto;margin-right:auto;box-sizing:border-box;background:linear-gradient(135deg,#0b0e1a,#1a0f2e);border-radius:12px;padding:28px 24px;text-align:left;">
+  <p style="text-align:left;margin:0 0 10px 0;"><span style="font-size:13px;letter-spacing:3px;color:#f0b429;">热点快跟 · GitHub 当日 Trending 榜首</span></p>
+  <p style="text-align:left;margin:0 0 6px 0;"><span style="font-size:24px;font-weight:bold;color:#ffffff;">Google 还在搜编辑，</span></p>
+  <p style="text-align:left;margin:0 0 12px 0;"><span style="font-size:24px;font-weight:bold;color:#ffffff;">它已经搜遍了 30 个平台的人</span></p>
+  <p style="text-align:left;margin:0;"><span style="font-size:13px;color:#8b949e;">78,000+ 星 · 11 个月从 0 到榜首 · MIT 开源</span></p>
+</section>
+
+<!-- ===== 开头钩子 ===== -->
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;">明天要见一个重要客户，你上网查他的资料，搜出来的是什么？</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;">一份 2023 年就没更新过的 LinkedIn 存档。</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;">而他过去 30 天在 X 上骂过什么、在 Reddit 被围观过什么、在 YouTube 说过什么——Google 一条都没有。</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;">这不是搜索不行，是结构性盲区：<strong>Reddit 是围墙花园、X 封了免费 API、TikTok 干脆没有搜索入口</strong>。每家 AI 都只能看到几面墙——ChatGPT 有 Reddit 没有X，Gemini 有 YouTube 没有 Reddit，Claude 两头都没有。</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;">GitHub 今日 Trending 榜首项目 <strong>last30days</strong>（78,000+ 星，MIT）干了件狠事：<strong>你自己带钥匙，AI 代理替你同时潜入所有花园</strong>。</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;">官方 README 里那句定位堪称狂妄：</p>
+<p style="text-align:center;"><img src="https://gcore.jsdelivr.net/gh/mvanhorn/last30days-skill@28fc8d4f40f8a9b53278e562075b78fe333ee417/shots/card_positioning.png" alt="定位金句卡" style="width:87%;display:block;margin-left:auto;margin-right:auto;"></p>
+<p style="text-align:center;font-size:13px;color:#8b949e;margin-top:6px;">▲ 卡片为本号排版，引句来自项目 README 原文</p>
+
+<!-- ===== 01 怎么装 ===== -->
+<p style="text-align:left;padding:0 8px;"><span style="font-size:32px;font-weight:700;letter-spacing:1px;color:rgb(255,104,39);">01</span><span style="font-size:20px;font-weight:bold;color:#333333;"> 怎么装：一条命令，30 秒向导</span></p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;">它是 AI 技能（Agent Skill），装进你的 Claude Code / Codex / Cursor 后，斜杠一次即用。</p>
+<section style="width:87%;margin-left:auto;margin-right:auto;box-sizing:border-box;background:#0d1117;border-radius:8px;padding:14px 16px;text-align:left;">
+  <p style="text-align:left;margin:0;font-size:14px;line-height:1.8em;color:#3fb950;font-family:monospace;"># Claude Code（推荐，市场自动更新）</p>
+  <p style="text-align:left;margin:0;font-size:14px;line-height:1.8em;color:#3fb950;font-family:monospace;">/plugin marketplace add mvanhorn/last30days-skill</p>
+  <p style="text-align:left;margin:6px 0 0 0;font-size:14px;line-height:1.8em;color:#3fb950;font-family:monospace;"># 50+ 宿主通用（Codex / Cursor / Copilot / Gemini CLI）</p>
+  <p style="text-align:left;margin:0;font-size:14px;line-height:1.8em;color:#3fb950;font-family:monospace;">npx skills add mvanhorn/last30days-skill -g</p>
+</section>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;">DeepSeek Harness（DSH）用户零配置：全局安装后它自动读 ~/.agents/skills，重启 DSH 就能用。</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;">第一次跑 /last30days，内置向导 30 秒解锁更多源。装法全表（claude.ai 网页版 / Claude Desktop / OpenClaw 都有）在「阅读原文」的 README 里。</p>
+<p style="text-align:center;"><img src="https://gcore.jsdelivr.net/gh/mvanhorn/last30days-skill@28fc8d4f40f8a9b53278e562075b78fe333ee417/shots/frame_mid.png" alt="官方物料：并行搜索的围墙花园" style="width:87%;display:block;margin-left:auto;margin-right:auto;"></p>
+<p style="text-align:center;font-size:13px;color:#8b949e;margin-top:6px;">▲ 官方演示图：一打围墙花园，一个代理并行搜（素材来自项目官方 GIF）</p>
+
+<!-- ===== 02 怎么用 ===== -->
+<p style="text-align:left;padding:0 8px;"><span style="font-size:32px;font-weight:700;letter-spacing:1px;color:rgb(255,104,39);">02</span><span style="font-size:20px;font-weight:bold;color:#333333;"> 怎么用：查人 / 查公司 / 抢话题</span></p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;"><strong>查人</strong>：/last30days 人名——README 里最生动的例子是查一位工程师：过去 30 天他跳槽 OpenAI 干 Codex、在跟 Anthropic 的第三方代理封禁较劲、GitHub 上合了 23 个 PR、Reddit 社区还在吵他算英雄还是烦人。这些 LinkedIn 上一个字都没有。</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;"><strong>查公司</strong>：/last30days 公司名——v4 版本的两个「秘密信号」是它最值钱的设计：</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;"><strong>招聘页信号</strong>：直接读公司自己的招聘页，新团队没人报道过的岗位会被单独点名——业务方向在官宣之前，招聘页早就说了。</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;"><strong>专利信号</strong>：读当月美国专利申请，只标「不合常理」和「描述了未发布功能」的那种。</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;"><strong>抢话题</strong>：/last30days 最近 AI agents 圈在爆什么？——它会切到发现模式，扫 Reddit 分区 + HN + Digg，给你 5-10 个按上升速度排好的选题，每个都带跨平台数据和现成的追问命令。</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;">计分逻辑是它的灵魂：<strong>1500 赞的 Reddit 帖 &gt; 没人读的软文；66K 真金白银下注的 Polymarket 赔率 &gt; 大 V 的嘴</strong>。社交相关性，不是 SEO 相关性。</p>
+<p style="text-align:center;"><img src="https://gcore.jsdelivr.net/gh/mvanhorn/last30days-skill@28fc8d4f40f8a9b53278e562075b78fe333ee417/shots/frame_open.png" alt="官方物料：标题卡" style="width:87%;display:block;margin-left:auto;margin-right:auto;"></p>
+<p style="text-align:center;font-size:13px;color:#8b949e;margin-top:6px;">▲ 官方片头：the last 30 days — from the people, not editors</p>
+
+<!-- ===== 03 中文用户专属 ===== -->
+<p style="text-align:left;padding:0 8px;"><span style="font-size:32px;font-weight:700;letter-spacing:1px;color:rgb(255,104,39);">03</span><span style="font-size:20px;font-weight:bold;color:#333333;"> 中文用户加餐：小红书 / 掘金 / V2EX 都能搜</span></p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;">README 的源清单里躺着三个中文源，很多只看安装命令的人根本没注意到：</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;"><strong>小红书</strong>：本地跑一个登录态的 xiaohongshu-mcp 服务，--search xhs 显式开启——中文消费/生活信号直接进简报。</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;"><strong>掘金</strong>：--search juejin 或 INCLUDE_SOURCES=juejin，中文开发者的一手实战帖按赞/藏/阅排序，免 key 免费。</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;"><strong>V2EX</strong>：同样一行环境变量，中文技术圈的讨论热帖直采，免 key 免费。</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;">对内容创作者来说，这三个源就是差异化武器：别人还在搬运 Google 结果，你已经在引用掘金实操帖和小红书真实反馈了。</p>
+<p style="text-align:center;"><img src="https://gcore.jsdelivr.net/gh/mvanhorn/last30days-skill@28fc8d4f40f8a9b53278e562075b78fe333ee417/shots/card_quote.png" alt="网友证言卡" style="width:87%;display:block;margin-left:auto;margin-right:auto;"></p>
+<p style="text-align:center;font-size:13px;color:#8b949e;margin-top:6px;">▲ 卡片为本号排版，证言来自 README「What people are saying」原文</p>
+
+<!-- ===== 04 避坑 ===== -->
+<p style="text-align:left;padding:0 8px;"><span style="font-size:32px;font-weight:700;letter-spacing:1px;color:rgb(255,104,39);">04</span><span style="font-size:20px;font-weight:bold;color:#333333;"> 这些坑，官方没细说</span></p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;"><strong>坑一：同一台机器别装两遍。</strong>Claude Code 市场装法和 npx skills 装法可以共存，但宿主不去重——两份都激活时 /last30days 会出两个入口。官方原话「one install method per machine」。</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;"><strong>坑二：X 只搜得到最近一周。</strong>官方 X API 免费档只给最近 7 天，除非你的开发者项目有全库权限。想搜 30 天前的推文，得靠浏览器登录态（免费）补位。工具名虽然叫 last30days，X 这一面墙实际只有 7 天纵深——别拿它考古。</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;"><strong>坑三：两套装法密钥不互通。</strong>Claude Desktop 和 Claude Code 是两套独立凭据库，一边配好的 key 另一边要重录一遍——官方设计如此，别白折腾。</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;"><strong>坑四：报告保存位置会「隐身」。</strong>默认写到 ~/Documents/Last30Days/，很多用户找不到输出在哪。要精确控制就用 --output &lt;文件&gt;，接脚本用 --emit=json。</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;"><strong>坑五：Windows 先别碰 Claude Desktop 版</strong>——官方明说 Windows 支持推迟（per-platform manifest 还没理顺），Windows 用户走 npx skills 路线最稳。</p>
+
+<!-- ===== 缺陷披露 ===== -->
+<p style="text-align:left;padding:0 8px;"><span style="font-size:20px;font-weight:bold;color:#333333;">泼冷水的部分，也得说</span></p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;"><strong>其一，云重排的隐私账。</strong>默认 auto 模式下，如果你 shell 里躺着 OPENAI_API_KEY 等任何一家的 key，引擎会把你的调研主题和入围片段发给那家模型做相关性打分。调研内容出本机——介意的话，官方给了保持本地打分的配置位，介意就改。</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;"><strong>其二， stars 生态位真相。</strong>它不生产信息，只做跨源搬运和汇总——被墙挡住的（私组、付费群、私信）依然拿不到；它并没突破任何平台的登录墙，只是把你自己的登录态用满了。</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;"><strong>其三，key 组合拳有学习成本。</strong>免费档开箱即用的只有 Reddit/HN/Polymarket/GitHub；X/YouTube/TikTok 的完整纵深要自己供 key 或登录态。第一次配置按 30 分钟预算。</p>
+<section style="width:87%;margin-left:auto;margin-right:auto;box-sizing:border-box;background:#fff8c5;border-radius:8px;padding:14px 16px;text-align:left;">
+  <p style="text-align:left;margin:0;font-size:15px;line-height:1.9em;color:#9a6700;"><strong>一句大实话</strong>：装完 ≠ 全源解锁。开箱只通 4 个免费源，要榨满 30 个平台的纵深，钥匙得一把把自己插进去——它是桥梁，不是万能钥匙。</p>
+</section>
+
+<!-- ===== 金句总结暗卡 ===== -->
+<section style="width:87%;margin-left:auto;margin-right:auto;box-sizing:border-box;background:linear-gradient(135deg,#0b0e1a,#1a0f2e);border-radius:12px;padding:22px 24px;text-align:center;">
+  <p style="text-align:center;margin:0;font-size:17px;line-height:2em;color:#f0b429;font-weight:bold;">每家 AI 都困在围墙花园里，直到你自己交出钥匙。</p>
+  <p style="text-align:center;margin:6px 0 0 0;font-size:14px;color:#8b949e;">Google 聚合编辑写的东西，它聚合的是「人」此刻正在说什么。</p>
+</section>
+
+<!-- ===== 增长曲线图（金句后压轴） ===== -->
+<p style="text-align:center;"><img src="https://gcore.jsdelivr.net/gh/mvanhorn/last30days-skill@28fc8d4f40f8a9b53278e562075b78fe333ee417/shots/star_history.png" alt="star 增长曲线" style="width:87%;display:block;margin-left:auto;margin-right:auto;"></p>
+<p style="text-align:center;font-size:13px;color:#8b949e;margin-top:6px;">▲ 11 个月 0 → 77.7K，近 30 天 +11,560，三次登顶 Trending 全标在图上（官方 star-history，2026-11-30 更新）</p>
+
+<!-- ===== 开源地址卡 ===== -->
+<section style="width:87%;margin-left:auto;margin-right:auto;box-sizing:border-box;background:#ddf4e4;border-radius:12px;padding:18px 20px;text-align:center;">
+  <p style="text-align:center;margin:0 0 6px 0;font-size:16px;font-weight:bold;color:#116329;">last30days · MIT 开源</p>
+  <p style="text-align:center;margin:0;font-size:14px;line-height:1.9em;color:#1a7f37;">GitHub 搜索 mvanhorn/last30days-skill</p>
+  <p style="text-align:center;margin:4px 0 0 0;font-size:13px;color:#1a7f37;">点击文末「阅读原文」直达仓库</p>
+</section>
+
+<!-- ===== 互动钩子 ===== -->
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;">最后留个作业：装好后先跑 /last30days 你的行业关键词，看看「过去 30 天行业里真正发生了什么」——很多答案会跟你的直觉不一样。</p>
+<p style="text-align:left;font-size:17px;line-height:2em;letter-spacing:0.034em;padding:0 8px;color:#333333;">点菜时间：下期想看「用它的发现模式做选题雷达实录」，还是「Agent Skill 生态其他爆款盘点」？评论区点赞最高的下期安排。</p>
+
+<!-- ===== 关注卡 ===== -->
+<section style="width:87%;margin-left:auto;margin-right:auto;box-sizing:border-box;background:#f6f8fa;border-radius:12px;padding:16px 20px;text-align:center;">
+  <p style="text-align:center;margin:0;font-size:15px;color:#57606a;">我是小薅薅，每周拆一个能直接上手的开源工具。</p>
+  <p style="text-align:center;margin:4px 0 0 0;font-size:13px;color:#8b949e;">关注不迷路，下期选题可能就是上一期的菜。</p>
+</section>
+</body>
+</html>

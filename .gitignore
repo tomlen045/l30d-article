@@ -1,0 +1,5 @@
+_ad.gif
+_star_history.svg
+*.pyc
+.DS_Store
+__pycache__/
