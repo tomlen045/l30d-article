@@ -7,7 +7,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TARGET = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "l30d_article.html")
-SHA = "28fc8d4f40f8a9b53278e562075b78fe333ee417"
+SHA = "d45a5908062f5840e092097a59c960c7962a09d0"
 
 html = open(TARGET, encoding="utf-8").read()
 issues = []
